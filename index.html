@@ -1,164 +1,177 @@
 <!DOCTYPE html>
-<!-- saved from url=(0061)file:///C:/Users/ASTRID/Downloads/trad_burger_menu%20(1).html -->
-<html lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Trad'Burger &amp; Co - Menu</title>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trad'Burger & Co | Food Truck</title>
+  <meta name="description" content="Trad'Burger & Co - Food truck burgers, salades, frites maison et boissons à Valence et alentours.">
   <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #111;
-      color: #fff;
+    :root{
+      --black:#0d0d0d;
+      --dark:#171717;
+      --card:#202020;
+      --orange:#f5a400;
+      --red:#d63b1f;
+      --cream:#fff3d6;
+      --white:#ffffff;
+      --muted:#d7d7d7;
     }
-    header {
-      text-align: center;
-      padding: 35px 20px;
-      background: linear-gradient(135deg, #111, #222);
-      border-bottom: 4px solid #f5a400;
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--black);color:var(--white)}
+    a{color:inherit}
+    header{
+      min-height:90vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:30px 18px;
+      background:
+        linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.82)),
+        radial-gradient(circle at 80% 10%,#733400,transparent 35%),
+        radial-gradient(circle at 10% 90%,#4d1305,transparent 35%),
+        #101010;
+      border-bottom:6px solid var(--orange);
     }
-    header h1 {
-      margin: 0;
-      font-size: 48px;
-      color: #f5a400;
-      text-transform: uppercase;
+    .hero{max-width:920px}
+    .badge{
+      display:inline-block;
+      padding:10px 18px;
+      border:2px solid var(--orange);
+      border-radius:999px;
+      color:var(--orange);
+      font-weight:700;
+      letter-spacing:.8px;
+      margin-bottom:22px;
+      text-transform:uppercase;
     }
-    header p {
-      margin: 8px 0 0;
-      font-size: 18px;
-    }
-    main {
-      max-width: 1100px;
-      margin: auto;
-      padding: 25px;
-    }
-    section {
-      margin-bottom: 30px;
-      background: #1c1c1c;
-      border-radius: 14px;
-      padding: 22px;
-      border: 1px solid #333;
-    }
-    h2 {
-      margin-top: 0;
-      color: #f5a400;
-      border-bottom: 2px solid #f5a400;
-      padding-bottom: 8px;
-      text-transform: uppercase;
-    }
-    .item {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 15px;
-      padding: 14px 0;
-      border-bottom: 1px dashed #555;
-    }
-    .item:last-child {
-      border-bottom: none;
-    }
-    .item h3 {
-      margin: 0 0 6px;
-      color: #fff;
-      font-size: 22px;
-    }
-    .item p {
-      margin: 0;
-      color: #ddd;
-      line-height: 1.4;
-    }
-    .price {
-      min-width: 75px;
-      text-align: center;
-      border: 2px solid #f5a400;
-      border-radius: 8px;
-      padding: 8px;
-      color: #f5a400;
-      font-weight: bold;
-      height: fit-content;
-    }
-    .simple-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-    .tag {
-      background: #2a2a2a;
-      border: 1px solid #f5a400;
-      color: #fff;
-      padding: 10px 14px;
-      border-radius: 20px;
-    }
-    footer {
-      text-align: center;
-      padding: 25px;
-      color: #f5a400;
-      border-top: 1px solid #333;
-    }
-    @media (max-width: 650px) {
-      header h1 { font-size: 34px; }
-      .item { grid-template-columns: 1fr; }
-      .price { width: 80px; }
+    h1{margin:0;color:var(--orange);font-size:clamp(44px,9vw,104px);line-height:.9;text-transform:uppercase}
+    .amp{display:block;color:var(--white);font-size:clamp(34px,7vw,76px);margin-top:8px}
+    .hero p{font-size:clamp(18px,2.5vw,24px);line-height:1.45;color:var(--cream);max-width:760px;margin:25px auto}
+    .buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+    .btn{background:var(--orange);color:#111;text-decoration:none;font-weight:800;padding:15px 25px;border-radius:999px;box-shadow:0 8px 22px rgba(245,164,0,.25)}
+    .btn.secondary{background:transparent;color:var(--white);border:2px solid var(--orange)}
+    nav{position:sticky;top:0;z-index:10;background:#080808e6;backdrop-filter:blur(8px);border-bottom:1px solid #333}
+    nav .wrap{max-width:1100px;margin:auto;display:flex;gap:18px;justify-content:center;flex-wrap:wrap;padding:13px}
+    nav a{text-decoration:none;color:var(--muted);font-weight:700}
+    nav a:hover{color:var(--orange)}
+    main{max-width:1120px;margin:auto;padding:34px 18px 70px}
+    .intro{text-align:center;max-width:850px;margin:10px auto 42px;color:var(--muted);font-size:19px;line-height:1.6}
+    .section-title{display:inline-block;background:var(--orange);color:#111;padding:10px 18px;border-radius:10px;transform:rotate(-1deg);text-transform:uppercase;margin:0 0 22px;font-size:30px}
+    section{margin:46px 0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+    .card{background:linear-gradient(180deg,#242424,#181818);border:1px solid #333;border-radius:18px;padding:20px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+    .card h3{margin:0 0 9px;color:var(--orange);font-size:25px}
+    .card p{margin:0 0 16px;color:var(--muted);line-height:1.45}
+    .price{display:inline-block;min-width:84px;padding:8px 14px;border:2px solid var(--orange);border-radius:999px;color:var(--orange);font-weight:800;text-align:center}
+    .tag-list{display:flex;flex-wrap:wrap;gap:12px}
+    .tag{background:#242424;border:1px solid var(--orange);border-radius:999px;padding:11px 16px}
+    .infos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+    .info{background:#171717;border-left:5px solid var(--orange);border-radius:12px;padding:20px}
+    .info h3{margin:0 0 10px;color:var(--orange)}
+    .notice{background:#2a1b00;border:1px solid var(--orange);border-radius:16px;padding:18px;color:var(--cream);line-height:1.5}
+    footer{text-align:center;background:#070707;border-top:1px solid #333;padding:34px 18px;color:var(--muted)}
+    footer strong{color:var(--orange)}
+    @media(max-width:650px){
+      header{min-height:78vh}
+      .section-title{font-size:24px}
+      nav .wrap{font-size:14px;gap:12px}
     }
   </style>
 </head>
 <body>
   <header>
-    <h1>Trad'Burger &amp; Co</h1>
-    <p>Food truck burgers • Fait maison • Produits frais</p>
+    <div class="hero">
+      <span class="badge">Food Truck • Burgers • Fait maison</span>
+      <h1>Trad'Burger<span class="amp">& Co</span></h1>
+      <p>Burgers généreux, frites maison, salades fraîches et recettes gourmandes à emporter à Valence et alentours.</p>
+      <div class="buttons">
+        <a class="btn" href="#menu">Voir le menu</a>
+        <a class="btn secondary" href="#contact">Nous trouver</a>
+      </div>
+    </div>
   </header>
 
+  <nav>
+    <div class="wrap">
+      <a href="#menu">Burgers</a>
+      <a href="#salades">Salades</a>
+      <a href="#partager">À partager</a>
+      <a href="#boissons">Boissons</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
   <main>
-    <section>
-      <h2>🍔 Burgers</h2>
-      <div class="item"><div><h3>Le Carnivore</h3><p>Steak haché français, bacon, cheddar, sucrine, tomate, oignons, frites.</p></div><div class="price">€</div></div>
-      <div class="item"><div><h3>Le Veggie</h3><p>Courgettes et aubergines snackées, oignons caramélisés, sucrine, tomate, crème de chèvre au pesto.</p></div><div class="price">€</div></div>
-      <div class="item"><div><h3>L'Espagnol</h3><p>Steak haché français, cheddar, chorizo, compotée de poivrons, salade, oignons.</p></div><div class="price">€</div></div>
-      <div class="item"><div><h3>Le Barbecue</h3><p>Steak haché français, bacon, cheddar, oignons rouges, cornichons, sauce barbecue.</p></div><div class="price">€</div></div>
-      <div class="item"><div><h3>Le Cajun</h3><p>Poulet mariné aux épices cajun, emmental, compotée d'oignons, cornichons, sauce cajun.</p></div><div class="price">€</div></div>
-      <div class="item"><div><h3>Le Big Cheese</h3><p>Double steak haché français, double cheddar, iceberg, cornichons.</p></div><div class="price">€</div></div>
-      <div class="item"><div><h3>Burger Enfant</h3><p>Steak haché, cheddar, ketchup.</p></div><div class="price">€</div></div>
-    </section>
+    <p class="intro">
+      Bienvenue chez <strong>Trad'Burger & Co</strong>. Un menu simple, gourmand et convivial pour manger rapidement, bien et généreusement.
+    </p>
 
-    <section>
-      <h2>🥗 Salades</h2>
-      <div class="item"><div><h3>La Nordique</h3><p>Salade, saumon fumé, tomates, oignons, olives, vinaigrette citronnée.</p></div><div class="price">€</div></div>
-      <div class="item"><div><h3>La Poulet</h3><p>Salade, poulet rôti, tomates, oignons frits, olives.</p></div><div class="price">€</div></div>
-    </section>
-
-    <section>
-      <h2>🍟 À partager</h2>
-      <div class="item"><div><h3>Frites maison</h3></div><div class="price">€</div></div>
-      <div class="item"><div><h3>Poulet croustillant maison</h3></div><div class="price">€</div></div>
-      <div class="item"><div><h3>Planche apéritive</h3></div><div class="price">€</div></div>
-    </section>
-
-    <section>
-      <h2>🥤 Boissons</h2>
-      <div class="item"><div><h3>Coca-Cola 33 cl</h3></div><div class="price">€</div></div>
-      <div class="item"><div><h3>Coca-Cola Zéro 33 cl</h3></div><div class="price">€</div></div>
-      <div class="item"><div><h3>Ice Tea 33 cl</h3></div><div class="price">€</div></div>
-      <div class="item"><div><h3>Minute Maid 33 cl</h3></div><div class="price">€</div></div>
-      <div class="item"><div><h3>Perrier 33 cl</h3></div><div class="price">€</div></div>
-      <div class="item"><div><h3>Eau plate 50 cl</h3></div><div class="price">€</div></div>
-    </section>
-
-    <section>
-      <h2> sauces</h2>
-      <div class="simple-list">
-        <span class="tag">Ketchup</span>
-        <span class="tag">Mayonnaise</span>
-        <span class="tag">Blanche</span>
-        <span class="tag">Barbecue</span>
-        <span class="tag">Moutarde</span>
-        <span class="tag">Algérienne</span>
-        <span class="tag">Andalouse</span>
+    <section id="menu">
+      <h2 class="section-title">🍔 Burgers</h2>
+      <div class="grid">
+        <div class="card"><h3>Le Carnivore</h3><p>Steak haché français, bacon, cheddar, sucrine, tomate, oignons, frites.</p><span class="price">Prix à venir</span></div>
+        <div class="card"><h3>Le Veggie</h3><p>Courgettes et aubergines snackées, oignons caramélisés, sucrine, tomate, crème de chèvre au pesto.</p><span class="price">Prix à venir</span></div>
+        <div class="card"><h3>L'Espagnol</h3><p>Steak haché français, cheddar, chorizo, compotée de poivrons, salade, oignons.</p><span class="price">Prix à venir</span></div>
+        <div class="card"><h3>Le Barbecue</h3><p>Steak haché français, bacon, cheddar, oignons rouges, cornichons, sauce barbecue.</p><span class="price">Prix à venir</span></div>
+        <div class="card"><h3>Le Cajun</h3><p>Poulet mariné aux épices cajun, emmental, compotée d'oignons, cornichons, sauce cajun.</p><span class="price">Prix à venir</span></div>
+        <div class="card"><h3>Le Big Cheese</h3><p>Double steak haché français, double cheddar, iceberg, cornichons.</p><span class="price">Prix à venir</span></div>
+        <div class="card"><h3>Burger Enfant</h3><p>Steak haché, cheddar, ketchup.</p><span class="price">Prix à venir</span></div>
       </div>
+    </section>
+
+    <section id="salades">
+      <h2 class="section-title">🥗 Salades</h2>
+      <div class="grid">
+        <div class="card"><h3>La Nordique</h3><p>Salade, saumon fumé, tomates, oignons, olives, vinaigrette citronnée.</p><span class="price">Prix à venir</span></div>
+        <div class="card"><h3>La Poulet</h3><p>Salade, poulet rôti, tomates, oignons frits, olives.</p><span class="price">Prix à venir</span></div>
+      </div>
+    </section>
+
+    <section id="partager">
+      <h2 class="section-title">🍟 À partager</h2>
+      <div class="grid">
+        <div class="card"><h3>Frites maison</h3><p>Portion de frites dorées.</p><span class="price">Prix à venir</span></div>
+        <div class="card"><h3>Poulet croustillant maison</h3><p>Morceaux de poulet croustillants.</p><span class="price">Prix à venir</span></div>
+        <div class="card"><h3>Planche apéritive</h3><p>À partager entre amis ou en famille.</p><span class="price">Prix à venir</span></div>
+      </div>
+    </section>
+
+    <section id="boissons">
+      <h2 class="section-title">🥤 Boissons</h2>
+      <div class="grid">
+        <div class="card"><h3>Coca-Cola 33 cl</h3><span class="price">Prix à venir</span></div>
+        <div class="card"><h3>Coca-Cola Zéro 33 cl</h3><span class="price">Prix à venir</span></div>
+        <div class="card"><h3>Ice Tea 33 cl</h3><span class="price">Prix à venir</span></div>
+        <div class="card"><h3>Minute Maid 33 cl</h3><span class="price">Prix à venir</span></div>
+        <div class="card"><h3>Perrier 33 cl</h3><span class="price">Prix à venir</span></div>
+        <div class="card"><h3>Eau plate 50 cl</h3><span class="price">Prix à venir</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Sauces</h2>
+      <div class="tag-list">
+        <span class="tag">Ketchup</span><span class="tag">Mayonnaise</span><span class="tag">Blanche</span>
+        <span class="tag">Barbecue</span><span class="tag">Moutarde</span><span class="tag">Algérienne</span><span class="tag">Andalouse</span>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">📍 Nous trouver</h2>
+      <div class="infos">
+        <div class="info"><h3>Emplacement</h3><p>Valence et alentours.<br>Emplacements à préciser prochainement.</p></div>
+        <div class="info"><h3>Horaires</h3><p>Jours et horaires à compléter.</p></div>
+        <div class="info"><h3>Commander</h3><p>Téléphone, Facebook ou Instagram à ajouter.</p></div>
+      </div>
+      <p class="notice">Scannez le QR code ou partagez ce site pour consulter le menu à tout moment.</p>
     </section>
   </main>
 
   <footer>
-    Merci pour votre confiance • À bientôt !
+    <strong>Trad'Burger & Co</strong><br>
+    Burgers • Frites maison • Produits frais
   </footer>
-
-
-</body></html>
+</body>
+</html>
